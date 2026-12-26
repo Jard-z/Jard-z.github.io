@@ -3,19 +3,96 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jard777 GAME</title>
+<title>Sparkhold: Neon Swarm Survivor</title>
+<meta name="description" content="One-thumb neon arcade survivor for Android. Dodge the swarm, build combos, beat the bosses.">
+<meta property="og:title" content="Sparkhold: Neon Swarm Survivor">
+<meta property="og:description" content="One-thumb neon arcade survivor for Android.">
+<meta property="og:image" content="https://jard-z.github.io/img/icon.png">
+<link rel="icon" href="img/icon.png">
 <style>
-  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #0b0f1a; color: #e8f0ff;
-         font: 16px/1.5 system-ui, sans-serif; text-align: center; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #070b16; color: #dbe8f7; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main, footer, nav { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+  nav { padding-top: 16px; display: flex; gap: 4px; justify-content: flex-end; }
+  nav button { background: none; border: 0; color: #9db3cc; font: inherit; font-size: 15px; min-width: 44px; min-height: 44px; cursor: pointer; border-radius: 8px; }
+  nav button[aria-pressed="true"] { color: #5ee7ff; font-weight: 700; }
   a { color: #5ee7ff; }
-  h1 { margin: 0 0 .25em; font-size: 1.8em; }
+  :focus-visible { outline: 2px solid #5ee7ff; outline-offset: 2px; }
+  header { display: flex; gap: 24px; align-items: center; padding: 24px 0 8px; }
+  header img { width: 120px; height: 120px; border-radius: 26px; flex: none; }
+  h1 { margin: 0; font-size: clamp(2rem, 7vw, 3.2rem); line-height: 1.05; color: #fff; }
+  .sub { margin: 4px 0 0; color: #5ee7ff; font-weight: 600; }
+  .lead { max-width: 62ch; font-size: 1.15em; }
+  .soon { color: #ffd45e; font-weight: 600; }
+  .shots { display: flex; gap: 14px; overflow-x: auto; padding: 12px 0 20px; }
+  .shots img { width: 210px; height: auto; aspect-ratio: 9 / 16; border-radius: 16px; border: 1px solid #24395a; flex: none; }
+  h2 { margin: 28px 0 8px; color: #fff; font-size: 1.35em; }
+  ul { padding-left: 1.2em; max-width: 62ch; }
+  li { margin: 6px 0; }
+  footer { padding-top: 24px; padding-bottom: 48px; color: #9db3cc; }
+  footer p { margin: 4px 0; }
+  @media (max-width: 480px) { header { gap: 16px; } header img { width: 84px; height: 84px; border-radius: 18px; } }
 </style>
 </head>
 <body>
+<nav aria-label="Language">
+  <button data-l="en">EN</button><button data-l="uk">УК</button><button data-l="es">ES</button><button data-l="pt">PT</button>
+</nav>
 <main>
-  <h1>Jard777 GAME</h1>
-  <p>Sparkhold: Neon Swarm Survivor</p>
-  <p><a href="https://jard-z.github.io/core-guard-privacy/">Privacy Policy / Політика конфіденційності</a></p>
+  <header>
+    <img src="img/icon.png" alt="" width="256" height="256">
+    <div>
+      <h1>Sparkhold</h1>
+      <p class="sub">Neon Swarm Survivor</p>
+    </div>
+  </header>
+  <p class="lead" data-t="lead">A fast neon arcade survivor for one thumb. You are the core: drag to dodge, tap to dash, and your core fires on its own.</p>
+  <p class="soon" data-t="soon">Coming soon to Google Play for Android.</p>
+  <div class="shots" tabindex="0" role="group" aria-label="Screenshots">
+    <img src="img/swarm.jpg" alt="Gameplay" width="540" height="960">
+    <img src="img/boss.jpg" alt="Boss fight" width="540" height="960">
+    <img src="img/cards.jpg" alt="Upgrade cards" width="540" height="960">
+    <img src="img/tree.jpg" alt="Solar Tree" width="540" height="960">
+    <img src="img/map.jpg" alt="Sector map" width="540" height="960">
+  </div>
+  <h2 data-t="h">In the game</h2>
+  <ul>
+    <li data-t="f1">Pick 1 of 3 cards on every level up and build synergies and evolutions.</li>
+    <li data-t="f2">Fight a boss after every 5th wave.</li>
+    <li data-t="f3">Unlock 96 permanent upgrades in the Solar Tree.</li>
+    <li data-t="f4">Clear 15 levels on the sector map, and take on the daily challenge and quests.</li>
+    <li data-t="f5">Free to play. Ads are optional and give a reward.</li>
+  </ul>
+  <h2 data-t="sup">Support</h2>
+  <p><span data-t="mail">Questions, bugs or purchases:</span> <a href="mailto:vitalii0595@gmail.com">vitalii0595@gmail.com</a></p>
 </main>
+<footer>
+  <p><a id="policy" href="https://jard-z.github.io/core-guard-privacy/" data-t="pol">Privacy Policy</a></p>
+  <p>© 2026 Jard777 GAME</p>
+</footer>
+<script>
+const T = {
+  uk: { lead: 'Швидка неонова аркада на виживання для одного пальця. Ти і є ядро: тягни, щоб ухилятися, тапай, щоб зробити ривок, а стріляє ядро саме.', soon: 'Незабаром у Google Play для Android.', h: 'У грі',
+    f1: 'З кожним рівнем обирай 1 з 3 карток і збирай синергії та еволюції.', f2: 'Бийся з босом після кожної 5-ї хвилі.', f3: 'Відкрий 96 постійних покращень у Сонячному дереві.', f4: 'Пройди 15 рівнів на карті секторів, щоденний виклик і завдання.', f5: 'Гра безкоштовна. Реклама необов\'язкова і дає нагороду.',
+    sup: 'Підтримка', mail: 'Питання, помилки чи покупки:', pol: 'Політика конфіденційності' },
+  es: { lead: 'Un arcade de supervivencia neón y rápido para un solo pulgar. Tú eres el núcleo: arrastra para esquivar, toca para hacer un impulso y el núcleo dispara solo.', soon: 'Próximamente en Google Play para Android.', h: 'En el juego',
+    f1: 'Elige 1 de 3 cartas en cada subida de nivel y crea sinergias y evoluciones.', f2: 'Lucha contra un jefe tras cada 5.ª oleada.', f3: 'Desbloquea 96 mejoras permanentes en el Árbol solar.', f4: 'Supera 15 niveles en el mapa de sectores, el reto diario y las misiones.', f5: 'Gratis. Los anuncios son opcionales y dan una recompensa.',
+    sup: 'Soporte', mail: 'Preguntas, errores o compras:', pol: 'Política de privacidad' },
+  pt: { lead: 'Um arcade de sobrevivência neon e rápido para um dedo só. Você é o núcleo: arraste para desviar, toque para dar um avanço e o núcleo atira sozinho.', soon: 'Em breve no Google Play para Android.', h: 'No jogo',
+    f1: 'Escolha 1 de 3 cartas a cada nível e monte sinergias e evoluções.', f2: 'Enfrente um chefe a cada 5 ondas.', f3: 'Desbloqueie 96 melhorias permanentes na Árvore solar.', f4: 'Vença 15 fases no mapa de setores, o desafio diário e as missões.', f5: 'Grátis. Os anúncios são opcionais e dão uma recompensa.',
+    sup: 'Suporte', mail: 'Dúvidas, erros ou compras:', pol: 'Política de Privacidade' },
+};
+const nodes = [...document.querySelectorAll('[data-t]')];
+T.en = Object.fromEntries(nodes.map((n) => [n.dataset.t, n.textContent]));
+function setLang(l) {
+  document.documentElement.lang = l === 'pt' ? 'pt-BR' : l;
+  for (const n of nodes) n.textContent = T[l][n.dataset.t];
+  for (const b of document.querySelectorAll('nav button')) b.setAttribute('aria-pressed', String(b.dataset.l === l));
+  document.getElementById('policy').href = 'https://jard-z.github.io/core-guard-privacy/#' + l;
+}
+for (const b of document.querySelectorAll('nav button')) b.onclick = () => setLang(b.dataset.l);
+const first = (navigator.language || 'en').slice(0, 2);
+setLang(T[first] ? first : 'en');
+</script>
 </body>
 </html>
