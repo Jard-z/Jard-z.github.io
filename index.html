@@ -90,9 +90,14 @@ function setLang(l) {
   for (const b of document.querySelectorAll('nav button')) b.setAttribute('aria-pressed', String(b.dataset.l === l));
   document.getElementById('policy').href = 'https://jard-z.github.io/core-guard-privacy/#' + l;
 }
-for (const b of document.querySelectorAll('nav button')) b.onclick = () => setLang(b.dataset.l);
-const first = (navigator.language || 'en').slice(0, 2);
-setLang(T[first] ? first : 'en');
+for (const b of document.querySelectorAll('nav button')) b.onclick = () => {
+  setLang(b.dataset.l);
+  try { localStorage.setItem('site.lang', b.dataset.l); } catch { /* storage unavailable */ }
+};
+// English is the main language; another one opens only if the visitor picked it here before.
+let saved = null;
+try { saved = localStorage.getItem('site.lang'); } catch { /* storage unavailable */ }
+setLang(saved && Object.hasOwn(T, saved) ? saved : 'en');
 </script>
 </body>
 </html>
