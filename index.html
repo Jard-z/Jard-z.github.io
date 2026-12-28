@@ -3,101 +3,116 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sparkhold: Neon Swarm Survivor</title>
-<meta name="description" content="One-thumb neon arcade survivor for Android. Dodge the swarm, build combos, beat the bosses.">
-<meta property="og:title" content="Sparkhold: Neon Swarm Survivor">
-<meta property="og:description" content="One-thumb neon arcade survivor for Android.">
-<meta property="og:image" content="https://jard-z.github.io/img/icon.png">
-<link rel="icon" href="img/icon.png">
-<style>
-  * { box-sizing: border-box; }
-  body { margin: 0; background: #070b16; color: #dbe8f7; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  main, footer, nav { max-width: 960px; margin: 0 auto; padding: 0 20px; }
-  nav { padding-top: 16px; display: flex; gap: 4px; justify-content: flex-end; }
-  nav button { background: none; border: 0; color: #9db3cc; font: inherit; font-size: 15px; min-width: 44px; min-height: 44px; cursor: pointer; border-radius: 8px; }
-  nav button[aria-pressed="true"] { color: #5ee7ff; font-weight: 700; }
-  a { color: #5ee7ff; }
-  :focus-visible { outline: 2px solid #5ee7ff; outline-offset: 2px; }
-  header { display: flex; gap: 24px; align-items: center; padding: 24px 0 8px; }
-  header img { width: 120px; height: 120px; border-radius: 26px; flex: none; }
-  h1 { margin: 0; font-size: clamp(2rem, 7vw, 3.2rem); line-height: 1.05; color: #fff; }
-  .sub { margin: 4px 0 0; color: #5ee7ff; font-weight: 600; }
-  .lead { max-width: 62ch; font-size: 1.15em; }
-  .soon { color: #ffd45e; font-weight: 600; }
-  .shots { display: flex; gap: 14px; overflow-x: auto; padding: 12px 0 20px; }
-  .shots img { width: 210px; height: auto; aspect-ratio: 9 / 16; border-radius: 16px; border: 1px solid #24395a; flex: none; }
-  h2 { margin: 28px 0 8px; color: #fff; font-size: 1.35em; }
-  ul { padding-left: 1.2em; max-width: 62ch; }
-  li { margin: 6px 0; }
-  footer { padding-top: 24px; padding-bottom: 48px; color: #9db3cc; }
-  footer p { margin: 4px 0; }
-  @media (max-width: 480px) { header { gap: 16px; } header img { width: 84px; height: 84px; border-radius: 18px; } }
-</style>
+<title>Jard777 GAME</title>
+<meta name="description" content="Mobile arcade games you play with one thumb. Meet Sparkhold: Neon Swarm Survivor, coming soon to Google Play.">
+<meta name="theme-color" content="#2c1a5c">
+<link rel="canonical" href="https://jard-z.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jard777 GAME">
+<meta property="og:title" content="Jard777 GAME">
+<meta property="og:description" content="Mobile arcade games you play with one thumb. Meet Sparkhold: Neon Swarm Survivor, coming soon to Google Play.">
+<meta property="og:url" content="https://jard-z.github.io/">
+<meta property="og:image" content="https://jard-z.github.io/img/jard777-share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/jard777-icon.png">
+<link rel="apple-touch-icon" href="img/jard777-icon.png">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<nav aria-label="Language">
-  <button data-l="en">EN</button><button data-l="uk">УК</button><button data-l="es">ES</button><button data-l="pt">PT</button>
-</nav>
-<main>
-  <header>
-    <img src="img/icon.png" alt="" width="256" height="256">
-    <div>
-      <h1>Sparkhold</h1>
-      <p class="sub">Neon Swarm Survivor</p>
-    </div>
-  </header>
-  <p class="lead" data-t="lead">A fast neon arcade survivor for one thumb. You are the core: drag to dodge, tap to dash, and your core fires on its own.</p>
-  <p class="soon" data-t="soon">Coming soon to Google Play for Android.</p>
-  <div class="shots" tabindex="0" role="group" aria-label="Screenshots">
-    <img src="img/swarm.jpg" alt="Gameplay" width="540" height="960">
-    <img src="img/boss.jpg" alt="Boss fight" width="540" height="960">
-    <img src="img/cards.jpg" alt="Upgrade cards" width="540" height="960">
-    <img src="img/tree.jpg" alt="Solar Tree" width="540" height="960">
-    <img src="img/map.jpg" alt="Sector map" width="540" height="960">
+<header class="top">
+  <div class="wrap">
+    <a class="home" href="./" aria-label="Jard777 GAME"><svg viewBox="0 0 472 232" aria-hidden="true"><g stroke="#1d1240" stroke-width="16" paint-order="stroke"><path transform="translate(316)" fill="#ff4766" d="M0 0H156V48L72 232H6L84 58H0Z"/><path transform="translate(250)" fill="#ff8a2b" d="M0 0H156V48L72 232H6L84 58H0Z"/><path transform="translate(184)" fill="#ffd43a" d="M0 0H156V48L72 232H6L84 58H0Z"/></g><path d="M139 0V148A55 55 0 0 1 29 148V130" fill="none" stroke="#fff" stroke-width="58"/></svg><span>Jard777 GAME</span></a>
+    <nav class="langs" aria-label="Language">
+      <button type="button" data-l="en" aria-label="English">EN</button><button type="button" data-l="uk" aria-label="Українська">УК</button><button type="button" data-l="es" aria-label="Español">ES</button><button type="button" data-l="pt" aria-label="Português">PT</button>
+    </nav>
   </div>
-  <h2 data-t="h">In the game</h2>
-  <ul>
-    <li data-t="f1">Pick 1 of 3 cards on every level up and build synergies and evolutions.</li>
-    <li data-t="f2">Fight a boss after every 5th wave.</li>
-    <li data-t="f3">Unlock 96 permanent upgrades in the Solar Tree.</li>
-    <li data-t="f4">Clear 15 levels on the sector map, and take on the daily challenge and quests.</li>
-    <li data-t="f5">Free to play. Ads are optional and give a reward.</li>
-  </ul>
-  <h2 data-t="sup">Support</h2>
-  <p><span data-t="mail">Questions, bugs or purchases:</span> <a href="mailto:jard777.game@gmail.com">jard777.game@gmail.com</a></p>
+</header>
+<main>
+  <section class="hero">
+    <div class="bars" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="wrap">
+      <h1><svg class="lockup" viewBox="0 0 1347 402" role="img" aria-label="Jard777 GAME">
+        <path d="M139 0V148A55 55 0 0 1 29 148V128" fill="none" stroke="#fff" stroke-width="58"/>
+        <path fill="#fff" fill-rule="evenodd" d="M255 0H328L395 232H333.5L320 184H262.5L249 232H187ZM291 67L274.5 131.5H308Z"/>
+        <path fill="#fff" fill-rule="evenodd" d="M415 0H522A75 75 0 0 1 559 140L605 232H537L498 150H473V232H415ZM473 58V92H522A17 17 0 0 0 522 58Z"/>
+        <path fill="#fff" fill-rule="evenodd" d="M624 0H704A116 116 0 0 1 704 232H624ZM682 58V174H704A58 58 0 0 0 704 58Z"/>
+        <path transform="translate(839.5)" fill="#ffd43a" d="M0 0H156V48L72 232H6L84 58H0Z"/><path transform="translate(1015)" fill="#ff8a2b" d="M0 0H156V48L72 232H6L84 58H0Z"/><path transform="translate(1191)" fill="#ff4766" d="M0 0H156V48L72 232H6L84 58H0Z"/>
+        <path fill="#6a5f86" d="M0 347H244V357H0ZM1102 347H1347V357H1102Z"/>
+        <path fill="#ffd43a" d="M315 303H348V335H380V368H348V400H315V368H282V335H315Z"/>
+        <path d="M541 328.5A35 35 0 1 0 540 364" fill="none" stroke="#fff" stroke-width="23.5"/>
+        <path fill="#fff" fill-rule="evenodd" d="M512 346H551V364L545 375L512 369ZM607 304H635L663 397H637.5L632 377.5H609.5L604 397H579.5ZM621 331.5L614.5 357H628ZM691 304H716L739.5 342L763 304H788V397H764.5V344L742 382H737L714.5 344V397H691ZM816 304H877V326H839.5V339.5H871V362H839.5V375H877V397H816Z"/>
+        <circle cx="987" cy="370" r="22.5" fill="#ff8a2b"/><circle cx="1040" cy="333" r="22.5" fill="#ff4766"/>
+      </svg></h1>
+      <p data-t="tag">Mobile arcade games you play with one thumb.</p>
+      <a class="btn" href="#games" data-t="see">See our games</a>
+    </div>
+  </section>
+  <section class="band neon" id="games">
+    <div class="wrap"><h2 class="games-title" data-t="games">Games</h2></div>
+    <div class="wrap game">
+      <div>
+        <div class="name">
+          <img src="img/icon.png" alt="" width="256" height="256">
+          <div>
+            <h3>Sparkhold</h3>
+            <p>Neon Swarm Survivor</p>
+          </div>
+        </div>
+        <p class="lead" data-t="lead">A fast neon arcade survivor for one thumb. You are the core: drag to dodge, tap to dash, and your core fires on its own.</p>
+        <p class="soon" data-t="soon">Coming soon to Google Play for Android.</p>
+        <a class="btn" href="sparkhold/" data-t="more">More about Sparkhold</a>
+      </div>
+      <div class="phones">
+        <img src="img/swarm.jpg" alt="Sparkhold gameplay: the core surrounded by the swarm" width="540" height="960">
+        <img src="img/boss.jpg" alt="Sparkhold boss fight" width="540" height="960">
+      </div>
+    </div>
+  </section>
+  <section class="band contact" id="contact">
+    <div class="wrap">
+      <h2 data-t="mailH">Write to us</h2>
+      <p data-t="mail">Questions, bugs or purchases? Send us an email.</p>
+      <a href="mailto:jard777.game@gmail.com">jard777.game@gmail.com</a>
+    </div>
+  </section>
 </main>
 <footer>
-  <p><a id="policy" href="https://jard-z.github.io/core-guard-privacy/" data-t="pol">Privacy Policy</a></p>
-  <p>© 2026 Jard777 GAME</p>
+  <div class="wrap">
+    <p>© 2026 Jard777 GAME</p>
+    <a class="policy" href="https://jard-z.github.io/core-guard-privacy/" data-t="pol">Privacy Policy</a>
+  </div>
 </footer>
+<script src="site.js"></script>
 <script>
-const T = {
-  uk: { lead: 'Швидка неонова аркада на виживання для одного пальця. Ти і є ядро: тягни, щоб ухилятися, тапай, щоб зробити ривок, а стріляє ядро саме.', soon: 'Незабаром у Google Play для Android.', h: 'У грі',
-    f1: 'З кожним рівнем обирай 1 з 3 карток і збирай синергії та еволюції.', f2: 'Бийся з босом після кожної 5-ї хвилі.', f3: 'Відкрий 96 постійних покращень у Сонячному дереві.', f4: 'Пройди 15 рівнів на карті секторів, щоденний виклик і завдання.', f5: 'Гра безкоштовна. Реклама необов\'язкова і дає нагороду.',
-    sup: 'Підтримка', mail: 'Питання, помилки чи покупки:', pol: 'Політика конфіденційності' },
-  es: { lead: 'Un arcade de supervivencia neón y rápido para un solo pulgar. Tú eres el núcleo: arrastra para esquivar, toca para hacer un impulso y el núcleo dispara solo.', soon: 'Próximamente en Google Play para Android.', h: 'En el juego',
-    f1: 'Elige 1 de 3 cartas en cada subida de nivel y crea sinergias y evoluciones.', f2: 'Lucha contra un jefe tras cada 5.ª oleada.', f3: 'Desbloquea 96 mejoras permanentes en el Árbol solar.', f4: 'Supera 15 niveles en el mapa de sectores, el reto diario y las misiones.', f5: 'Gratis. Los anuncios son opcionales y dan una recompensa.',
-    sup: 'Soporte', mail: 'Preguntas, errores o compras:', pol: 'Política de privacidad' },
-  pt: { lead: 'Um arcade de sobrevivência neon e rápido para um dedo só. Você é o núcleo: arraste para desviar, toque para dar um avanço e o núcleo atira sozinho.', soon: 'Em breve no Google Play para Android.', h: 'No jogo',
-    f1: 'Escolha 1 de 3 cartas a cada nível e monte sinergias e evoluções.', f2: 'Enfrente um chefe a cada 5 ondas.', f3: 'Desbloqueie 96 melhorias permanentes na Árvore solar.', f4: 'Vença 15 fases no mapa de setores, o desafio diário e as missões.', f5: 'Grátis. Os anúncios são opcionais e dão uma recompensa.',
-    sup: 'Suporte', mail: 'Dúvidas, erros ou compras:', pol: 'Política de Privacidade' },
-};
-const nodes = [...document.querySelectorAll('[data-t]')];
-T.en = Object.fromEntries(nodes.map((n) => [n.dataset.t, n.textContent]));
-function setLang(l) {
-  document.documentElement.lang = l === 'pt' ? 'pt-BR' : l;
-  for (const n of nodes) n.textContent = T[l][n.dataset.t];
-  for (const b of document.querySelectorAll('nav button')) b.setAttribute('aria-pressed', String(b.dataset.l === l));
-  document.getElementById('policy').href = 'https://jard-z.github.io/core-guard-privacy/#' + l;
-}
-for (const b of document.querySelectorAll('nav button')) b.onclick = () => {
-  setLang(b.dataset.l);
-  try { localStorage.setItem('site.lang', b.dataset.l); } catch { /* storage unavailable */ }
-};
-// English is the main language; another one opens only if the visitor picked it here before.
-let saved = null;
-try { saved = localStorage.getItem('site.lang'); } catch { /* storage unavailable */ }
-setLang(saved && Object.hasOwn(T, saved) ? saved : 'en');
+initLanguages({
+  uk: {
+    lead: "Швидка неонова аркада на виживання для одного пальця. Ти і є ядро: тягни, щоб ухилятися, тапай, щоб зробити ривок, а стріляє ядро саме.",
+    soon: "Незабаром у Google Play для Android.",
+    mail: "Питання, помилки чи покупки? Надішли нам листа.",
+    tag: "Мобільні аркади, у які грають одним пальцем.",
+    see: "Наші ігри",
+    games: "Ігри",
+    more: "Більше про Sparkhold",
+  },
+  es: {
+    lead: "Un arcade de supervivencia neón y rápido para un solo pulgar. Tú eres el núcleo: arrastra para esquivar, toca para hacer un impulso y el núcleo dispara solo.",
+    soon: "Próximamente en Google Play para Android.",
+    mail: "¿Preguntas, errores o compras? Envíanos un correo.",
+    tag: "Juegos arcade para móvil que se juegan con un pulgar.",
+    see: "Ver nuestros juegos",
+    games: "Juegos",
+    more: "Más sobre Sparkhold",
+  },
+  pt: {
+    lead: "Um arcade de sobrevivência neon e rápido para um dedo só. Você é o núcleo: arraste para desviar, toque para dar um avanço e o núcleo atira sozinho.",
+    soon: "Em breve no Google Play para Android.",
+    mail: "Dúvidas, erros ou compras? Envie um e-mail.",
+    tag: "Jogos arcade para celular que você joga com um dedo.",
+    see: "Ver nossos jogos",
+    games: "Jogos",
+    more: "Mais sobre o Sparkhold",
+  },
+});
 </script>
 </body>
 </html>
