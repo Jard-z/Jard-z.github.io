@@ -17,7 +17,7 @@ function initLanguages(T) {
     document.documentElement.lang = l === 'pt' ? 'pt-BR' : l;
     for (const n of nodes) n.textContent = texts[l][n.dataset.t];
     for (const b of buttons) b.setAttribute('aria-pressed', String(b.dataset.l === l));
-    for (const a of document.querySelectorAll('.policy')) a.href = 'https://jard-z.github.io/core-guard-privacy/#' + (l === 'de' ? 'en' : l); // no German policy yet
+    for (const a of document.querySelectorAll('.policy')) a.href = 'https://jard-z.github.io/core-guard-privacy/#' + l;
   }
   for (const b of buttons) b.onclick = () => {
     setLang(b.dataset.l);
